@@ -29,4 +29,4 @@
 --------------
 
 <p align="center"><img width="346" height="234" alt="Image" src="https://github.com/user-attachments/assets/125488dd-b098-4c6b-b735-79ad02aad25e" />
-<p align="center"> ^ we're so doomed yuri 😂😂🤣
+<p align="center"> ^ we're so doomed yuri 😂😂🤣👀👀
